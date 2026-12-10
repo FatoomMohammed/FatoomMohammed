@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&text=Fatima%20Mohammed&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&color=0:0F172A,50:312E81,100:0891B2" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&text=Fatima%20Binte%20Mohammed&fontSize=48&fontColor=ffffff&fontAlignY=38&animation=fadeIn&color=0:0F172A,50:312E81,100:0891B2" />
 </p>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=2nd-Year+BTech+Student;Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Power+BI;Learning+%7C+Building+%7C+Growing" />
 </p>
